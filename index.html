@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Explore World - Travel</title>
+  <link rel="stylesheet" href="tar.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">Priyanshu</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h1>Discover New Places</h1>
+    <p>Adventure awaits. Let's explore the world together!</p>
+    <button onclick="scrollToSection('destinations')">Explore Now</button>
+  </section>
+
+  <section id="destinations" class="section">
+    <h2>Top Destinations</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.7xJp0D6M1bXWJb2g3KbyIgHaE-?pid=Api&P=0&h=180" alt="Paris">
+        <h3>Paris</h3>
+        <p>The city of lights and romance.</p>
+      </div>
+      <div class="card">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.TnUUM96oTv_9INpG5uqv3AHaDm?pid=Api&P=0&h=180" alt="Bali">
+        <h3>Bali</h3>
+        <p>Tropical beaches and serene temples.</p>
+      </div>
+      <div class="card">
+        <img src="https://www.cuddlynest.com/blog/wp-content/uploads/2023/01/facts-about-new-york-central-park-scaled.jpg" alt="New York">
+        <h3>New York</h3>
+        <p>The city that never sleeps.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section about">
+    <h2>About Us</h2>
+    <p>
+      ExploreWorld is your trusted travel companion. We help you discover new places, cultures, and unforgettable memories.
+    </p>
+  </section>
+
+  <section id="contact" class="section contact">
+    <h2>Contact Us</h2>
+    <p>Email: priyanshujangid@gmail.com</p>
+    <p>Phone: +91 8829074900</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 ExploreWorld. Travel. Discover. Live.</p>
+  </footer>
+
+  <script>
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
